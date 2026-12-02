@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="theme-color" content="#172554">
+<title>AWASO STEM SHS LIBRARY 5.0</title>
+<style>
+:root{- bg:#f3f5fb;--panel:#fff;--text:#202b40;--muted:#78849a;--primary:#6045d8;--border:#e4e8f0;--green:#159b70;--red:#dc465d;--orange:#e99a31}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.sidebar{width:245px;position:fixed;inset:0 auto 0 0;background:#17213a;color:white;padding:22px 14px;overflow:auto}.brand{font-weight:900;font-size:19px;line-height:1.5;padding:8px 9px 28px}.brand span{color:#a996ff}.brand small{display:block;color:#aab5ce;font-size:11px;font-weight:normal}.nav-title{color:#8592ad;font-size:11px;margin:15px 10px;text-transform:uppercase}.nav-btn{width:100%;padding:13px 12px;border:0;background:transparent;color:#c9d1e2;text-align:left;border-radius:9px;margin:3px 0}.nav-btn.active,.nav-btn:hover{background:var(--primary);color:white}.main{margin-left:245px;padding:25px;max-width:1500px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}.topbar h2{margin:0}.topbar p{color:var(--muted);font-size:13px;margin:7px 0 0}.btn{border:0;border-radius:9px;padding:11px 15px;background:var(--primary);color:white;font-weight:bold}.btn.secondary{background:#eeeafd;color:var(--primary)}.btn.green{background:var(--green)}.btn.red{background:#ffebee;color:var(--red)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:20px}.stat,.panel{background:var(--panel);border:1px solid var(--border);border-radius:13px;padding:18px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:27px;margin-top:9px}.purple{color:var(--primary)}.green-text{color:var(--green)}.orange{color:var(--orange)}.red-text{color:var(--red)}.panel{margin-bottom:17px}.panel h3{margin:0 0 16px}.grid-two{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:12px;color:var(--muted)}input,select,textarea{width:100%;padding:12px;border:1px solid var(--border);border-radius:9px;background:white;color:var(--text);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--primary)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.full{grid-column:1/-1}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:15px}.search{flex:1;min-width:180px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:700px}th,td{padding:13px 10px;text-align:left;border-bottom:1px solid var(--border);font-size:13px}th{font-size:11px;color:var(--muted);text-transform:uppercase}.status{padding:5px 9px;border-radius:20px;font-size:11px;font-weight:bold}.active-status{background:#fff1d9;color:#aa701b}.returned-status{background:#e0f6ec;color:#16865d}.overdue-status{background:#ffe3e8;color:#d43e58}.actions{display:flex;gap:6px;flex-wrap:wrap}.actions button{padding:7px 9px;font-size:11px}.empty{text-align:center;padding:28px;color:var(--muted)}.hidden{display:none!important}.modal{position:fixed;inset:0;background:#0008;z-index:10;display:flex;align-items:center;justify-content:center;padding:15px}.modal-box{background:white;border-radius:16px;padding:22px;width:100%;max-width:570px;max-height:92vh;overflow:auto}.slip{border:2px solid #dcd5f7;border-radius:13px;padding:20px;background:#fff}.slip-header{text-align:center;border-bottom:1px dashed #bbb;padding-bottom:13px}.slip-header h2{font-size:19px;color:#4933a4}.slip-header p{font-size:12px;color:#777}.slip-number{background:#f0edff;padding:12px;border-radius:8px;text-align:center;margin:15px 0;font-weight:bold}.slip-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #eee;font-size:13px}.slip-row span{color:#777}.slip-note{font-size:12px;color:#777;line-height:1.6;margin-top:17px}.notice{padding:13px;background:#eeeaff;color:#5741a8;border-radius:9px;font-size:13px;margin-bottom:17px}.modal-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}.login-screen{position:fixed;inset:0;z-index:30;background:linear-gradient(135deg,#111b35,#352477);display:flex;align-items:center;justify-content:center;padding:18px}.login-card{width:100%;max-width:430px;background:white;padding:28px;border-radius:18px;box-shadow:0 20px 60px #0004}.login-card h1{margin:0 0 8px;color:#332078}.login-card p{color:var(--muted);font-size:13px;line-height:1.5}.login-card .field{margin:14px 0}.login-card .btn{width:100%;margin-top:8px}.small-note{font-size:11px;color:#8a92a3;line-height:1.5;margin-top:14px}.profile{font-size:12px;color:#c9d1e2;padding:12px 10px;border-top:1px solid #ffffff22;margin-top:15px}.metric-line{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);font-size:13px}.metric-line strong{color:var(--primary)}.stock-good{color:#16865d;font-weight:bold}.stock-low{color:#d43e58;font-weight:bold}.mini-btn{padding:7px 9px;font-size:11px}
+@media(max-width:850px){.sidebar{width:65px;padding:15px 7px}.brand{font-size:0;padding:10px 5px 25px}.brand:before{content:"AS";font-size:20px}.brand span,.brand small,.nav-title{display:none}.nav-btn{text-align:center;font-size:0;padding:14px 3px}.nav-btn::first-letter{font-size:19px}.profile{display:none}.main{margin-left:65px;padding:15px}}@media(max-width:560px){.stats{grid-template-columns:1fr 1fr;gap:9px}.stat{padding:13px}.stat strong{font-size:22px}.grid-two,.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.main{padding:11px}}
+
+/* VERSION 5.0 — premium dark redesign */
+:root{
+  --bg:#0b1220;--panel:#121d2e;--text:#edf3fb;--muted:#94a3b8;
+  --primary:#38bdf8;--border:#26364b;--green:#34d399;--red:#fb7185;--orange:#fbbf24
+}
+body{background:var(--bg);color:var(--text)}
+.sidebar{background:#080f1c;border-right:1px solid #1c2b40;box-shadow:8px 0 30px #0002}
+.brand{color:#f8fafc}
+.brand span{color:#38bdf8}
+.brand small{color:#8fa3bc}
+.nav-title{color:#647b98}
+.nav-btn{color:#b7c6d9}
+.nav-btn.active,.nav-btn:hover{background:#123b55;color:#e8f8ff}
+.main{color:var(--text)}
+.topbar p,.stat small,.field label,th,.slip-note{color:var(--muted)}
+.btn{background:#0284c7;color:white;box-shadow:0 5px 14px #0284c722}
+.btn:hover{filter:brightness(1.12)}
+.btn.secondary{background:#1b2b40;color:#b9eaff;border:1px solid #2c4963}
+.btn.green{background:#047857;color:white}
+.btn.red{background:#3b1c2a;color:#fda4af}
+.stat,.panel{background:linear-gradient(145deg,#142238,#101a2a);border:1px solid #26384f;box-shadow:0 8px 24px #0002}
+.stat strong{color:#f8fafc}
+.purple{color:#7dd3fc}
+.green-text{color:#6ee7b7}
+.orange{color:#fcd34d}
+.red-text{color:#fda4af}
+input,select,textarea{background:#0b1626;color:#edf3fb;border-color:#2a3d55}
+input::placeholder,textarea::placeholder{color:#64748b}
+input:focus,select:focus,textarea:focus{border-color:#38bdf8;box-shadow:0 0 0 3px #38bdf81c}
+option{background:#0b1626;color:#edf3fb}
+th,td{border-bottom-color:#26364b}
+.status.active-status{background:#453519;color:#fcd34d}
+.status.returned-status{background:#123d34;color:#6ee7b7}
+.status.overdue-status{background:#48212c;color:#fda4af}
+.notice{background:#102d42;color:#bae6fd;border:1px solid #1e4a68}
+.empty{color:#8fa3bc}
+.modal{background:#020617cc}
+.modal-box{background:#111d2e;color:#edf3fb;border:1px solid #30445e;box-shadow:0 24px 70px #0008}
+.slip{background:#f8fafc;color:#172033;border-color:#b7d5e8}
+.slip-header h2{color:#075985}
+.slip-number{background:#e0f2fe;color:#075985}
+.slip-row{border-bottom-color:#dbe5ee}
+.slip-row span{color:#64748b}
+.slip-note{color:#64748b}
+.login-screen{background:radial-gradient(circle at 15% 15%,#164e63 0,#0b1729 42%,#070d18 100%)}
+.login-card{background:#111d2e;color:#edf3fb;border:1px solid #2a3d55;box-shadow:0 25px 80px #0008}
+.login-card h1{color:#7dd3fc}
+.login-card p,.small-note{color:#9aabc0}
+.profile{color:#b7c6d9;border-top-color:#26364b}
+.metric-line{border-bottom-color:#26364b}
+.metric-line strong{color:#7dd3fc}
+.stock-good{color:#6ee7b7}
+.stock-low{color:#fda4af}
+#logoutButton{background:#1b2b40;color:#b9eaff;border:1px solid #2c4963}
+footer{color:#71839c}
+@media(max-width:850px){
+ .sidebar{background:#080f1c}
+ .nav-btn.active,.nav-btn:hover{background:#123b55}
+}
+
+</style></head><body>
+<div class="login-screen" id="loginScreen"><div class="login-card"><h1>AWASO STEM SHS</h1><h3 id="loginHeading">Librarian Login</h3><p id="loginIntro">Sign in to manage the school library borrowing register.</p><form id="loginForm"><div class="field" id="usernameField"><label>Username</label><input id="loginUsername" autocomplete="username" required placeholder="Create username"></div><div class="field"><label>Password</label><input id="loginPassword" type="password" autocomplete="current-password" required placeholder="Enter password"></div><div class="field hidden" id="confirmField"><label>Confirm password</label><input id="confirmPassword" type="password" placeholder="Re-enter password"></div><button class="btn" id="loginSubmit" type="submit">Sign in</button></form><div class="small-note" id="loginNote">Your first visit will ask you to create a librarian username and password. Keep them safe. This is a basic local-device login, not secure online authentication.</div></div></div>
+<aside class="sidebar"><div class="brand">AWASO STEM <span>LIBRARY</span><small>Library Management • 5.0</small></div><div class="nav-title">Main menu</div>
+<button class="nav-btn active" onclick="showPage('dashboard',this)">🏠 Dashboard</button><button class="nav-btn" onclick="showPage('borrow',this)">📤 New borrowing</button><button class="nav-btn" onclick="showPage('records',this)">📋 Borrowing register</button><button class="nav-btn" onclick="showPage('returns',this)">📥 Book returns</button><button class="nav-btn" onclick="showPage('history',this)">👨‍🎓 Student history</button><button class="nav-btn" onclick="showPage('analytics',this)">📊 Statistics</button><button class="nav-btn" onclick="showPage('inventory',this)">📚 Book inventory</button><div class="nav-title">Data management</div><button class="nav-btn" onclick="backupData()">💾 Backup records</button><button class="nav-btn" onclick="restoreData()">📂 Restore records</button><div class="profile">Signed in: <strong id="signedUser">Librarian</strong><br><button class="nav-btn" onclick="logout()">↪ Log out</button></div></aside>
+<button id="logoutButton" class="btn secondary" style="position:fixed;right:16px;top:12px;z-index:5" onclick="logout()">↪ Log out</button>
+<main class="main">
+<section id="dashboardPage"><div class="topbar"><div><h2>Library Dashboard 📚</h2><p>AWASO STEM SHS SCHOOL LIBRARY</p></div><button class="btn" onclick="showPage('borrow')">＋ Record borrowing</button></div><div class="notice">Welcome to Library 5.0. A simpler, redesigned workspace for books, borrowing, returns and student history.</div><div class="stats"><div class="stat"><small>Total transactions</small><strong class="purple" id="totalCount">0</strong></div><div class="stat"><small>Currently borrowed</small><strong class="orange" id="activeCount">0</strong></div><div class="stat"><small>Books returned</small><strong class="green-text" id="returnedCount">0</strong></div><div class="stat"><small>Overdue transactions</small><strong class="red-text" id="overdueCount">0</strong></div></div><div class="grid-two"><div class="panel"><h3>📋 Recent borrowing</h3><div class="table-wrap"><table><thead><tr><th>Student</th><th>Book</th><th>Status</th></tr></thead><tbody id="recentTable"></tbody></table></div></div><div class="panel"><h3>⚡ Quick actions</h3><div style="display:grid;gap:10px"><button class="btn" onclick="showPage('borrow')">📤 New borrowing record</button><button class="btn secondary" onclick="showPage('records')">📋 View all records</button><button class="btn secondary" onclick="showPage('history')">👨‍🎓 Student borrowing history</button><button class="btn secondary" onclick="showPage('returns')">📥 Record a return</button><button class="btn secondary" onclick="showPage('inventory')">📚 Manage book inventory</button><button class="btn secondary" onclick="backupData()">💾 Download backup</button></div></div></div></section>
+<section id="borrowPage" class="hidden"><div class="topbar"><div><h2>New Borrowing 📤</h2><p>Enter the student's details and the physical book borrowed.</p></div></div><div class="panel"><h3>Student and book information</h3><form id="borrowForm"><div class="form-grid"><div class="field full"><label>Student full name *</label><input id="studentName" required placeholder="Enter student's full name"></div><div class="field"><label>Student ID / Index number *</label><input id="studentId" required placeholder="e.g. AS12345"></div><div class="field"><label>Class *</label><input id="studentClass" required placeholder="e.g. Form 2 Science"></div><div class="field full"><label>Book title *</label><input id="bookTitle" required list="inventoryBookOptions" placeholder="Choose or type a registered book title"><datalist id="inventoryBookOptions"></datalist></div><div class="field"><label>Author (optional)</label><input id="bookAuthor" placeholder="Book author"></div><div class="field"><label>Book code (optional)</label><input id="bookCode" placeholder="Select a registered book code"></div><div class="field"><label>Date borrowed *</label><input id="borrowDate" type="date" required></div><div class="field"><label>Expected return date *</label><input id="dueDate" type="date" required></div><div class="field full"><label>Additional notes (optional)</label><textarea id="notes" rows="3" placeholder="Any extra information..."></textarea></div></div><div class="modal-actions"><button class="btn" type="submit">Generate borrowing slip</button><button class="btn secondary" type="reset">Clear form</button></div></form></div></section>
+<section id="recordsPage" class="hidden"><div class="topbar"><div><h2>Borrowing Register 📋</h2><p>All student borrowing transactions.</p></div><button class="btn secondary" onclick="backupData()">💾 Export backup</button></div><div class="panel"><div class="toolbar"><input id="recordSearch" class="search" placeholder="Search student, ID, book or transaction..." oninput="renderRecords()"><select id="recordFilter" onchange="renderRecords()"><option value="All">All records</option><option value="Borrowed">Borrowed</option><option value="Returned">Returned</option><option value="Overdue">Overdue</option></select></div><div class="table-wrap"><table><thead><tr><th>Transaction ID</th><th>Student</th><th>Book title</th><th>Borrowed</th><th>Due date</th><th>Status</th><th>Action</th></tr></thead><tbody id="recordsTable"></tbody></table></div></div></section>
+<section id="returnsPage" class="hidden"><div class="topbar"><div><h2>Book Returns 📥</h2><p>Confirm when students return their books.</p></div></div><div class="panel"><input class="search" id="returnSearch" placeholder="Search student, ID or book..." oninput="renderReturns()"><div class="table-wrap"><table><thead><tr><th>Student</th><th>Book</th><th>Due date</th><th>Status</th><th>Action</th></tr></thead><tbody id="returnsTable"></tbody></table></div></div></section>
+<section id="historyPage" class="hidden"><div class="topbar"><div><h2>Student Borrowing History 👨‍🎓</h2><p>Search using a student's name or ID/index number.</p></div></div><div class="panel"><div class="toolbar"><input id="historySearch" class="search" placeholder="Enter student name or ID..." oninput="renderHistory()"></div><div id="historySummary" class="notice">Search for a student to view their borrowing history.</div><div class="table-wrap"><table><thead><tr><th>Book title</th><th>Date borrowed</th><th>Due date</th><th>Return date</th><th>Status</th><th>Slip</th></tr></thead><tbody id="historyTable"><tr><td colspan="6" class="empty">No student selected.</td></tr></tbody></table></div></div></section>
+<section id="analyticsPage" class="hidden"><div class="topbar"><div><h2>Library Statistics 📊</h2><p>Quick overview of borrowing activity.</p></div></div><div class="stats"><div class="stat"><small>Unique students</small><strong class="purple" id="studentCount">0</strong></div><div class="stat"><small>Books currently out</small><strong class="orange" id="outCount">0</strong></div><div class="stat"><small>Overdue books</small><strong class="red-text" id="lateCount">0</strong></div><div class="stat"><small>Returned transactions</small><strong class="green-text" id="analyticsReturned">0</strong></div></div><div class="grid-two"><div class="panel"><h3>📚 Most borrowed titles</h3><div id="popularBooks"><div class="empty">No borrowing data yet.</div></div></div><div class="panel"><h3>👨‍🎓 Most active borrowers</h3><div id="activeStudents"><div class="empty">No borrowing data yet.</div></div></div></div><div class="panel"><h3>📌 Summary</h3><div class="metric-line"><span>Total borrowing transactions</span><strong id="sumTotal">0</strong></div><div class="metric-line"><span>Currently borrowed</span><strong id="sumActive">0</strong></div><div class="metric-line"><span>Returned</span><strong id="sumReturned">0</strong></div><div class="metric-line"><span>Overdue</span><strong id="sumOverdue">0</strong></div></div></section>
+
+<section id="inventoryPage" class="hidden">
+  <div class="topbar"><div><h2>Book Inventory 📚</h2><p>Register physical books and track copies available in the library.</p></div></div>
+  <div class="stats">
+    <div class="stat"><small>Registered titles</small><strong class="purple" id="invTitles">0</strong></div>
+    <div class="stat"><small>Total copies</small><strong id="invTotal">0</strong></div>
+    <div class="stat"><small>Copies available</small><strong class="green-text" id="invAvailable">0</strong></div>
+    <div class="stat"><small>Copies borrowed</small><strong class="orange" id="invBorrowed">0</strong></div>
+  </div>
+  <div class="panel">
+    <h3>➕ Register a book</h3>
+    <form id="inventoryForm">
+      <div class="form-grid">
+        <div class="field full"><label>Book title *</label><input id="invTitle" required placeholder="Enter the full book title"></div>
+        <div class="field"><label>Author</label><input id="invAuthor" placeholder="Author's name"></div>
+        <div class="field"><label>Book code / accession number *</label><input id="invCode" required placeholder="Unique library code"></div>
+        <div class="field"><label>Category / subject</label><input id="invCategory" placeholder="e.g. Mathematics, Science, Novel"></div>
+        <div class="field"><label>Total copies owned *</label><input id="invCopies" type="number" min="1" step="1" required value="1"></div>
+      </div>
+      <div class="modal-actions"><button class="btn" type="submit">Save book to inventory</button><button class="btn secondary" type="reset">Clear form</button></div>
+    </form>
+  </div>
+  <div class="panel">
+    <h3>📖 Registered books</h3>
+    <div class="toolbar"><input id="inventorySearch" class="search" placeholder="Search title, author, code or category..." oninput="renderInventory()"></div>
+    <div class="table-wrap"><table><thead><tr><th>Book</th><th>Code</th><th>Category</th><th>Total</th><th>Borrowed</th><th>Available</th><th>Action</th></tr></thead><tbody id="inventoryTable"></tbody></table></div>
+  </div>
+  <div class="notice">Availability is calculated from active borrowing records. A book's available copies increase automatically when it is marked as returned.</div>
+</section>
+
+<footer>AWASO STEM SHS SCHOOL LIBRARY • DIGITAL REGISTER • VERSION 4.0</footer></main>
+<div class="modal hidden" id="slipModal"><div class="modal-box"><div class="slip" id="slipContent"></div><div class="modal-actions"><button class="btn" onclick="copySlip()">Copy borrowing slip</button><button class="btn secondary" onclick="closeSlip()">Close</button></div></div></div><input type="file" id="restoreInput" accept=".json,application/json" class="hidden">
+<script>
+"use strict";
+const STORAGE_KEY="awasoLibraryRegisterV2",AUTH_KEY="awasoLibraryAuthV3";
+let records=loadRecords(),currentSlipId=null,auth=loadAuth();
+const INVENTORY_KEY="awasoLibraryInventoryV4";
+let inventory=loadInventory();
+function loadInventory(){try{const d=JSON.parse(localStorage.getItem(INVENTORY_KEY)||"[]");return Array.isArray(d)?d:[]}catch(e){return []}}
+function saveInventory(){try{localStorage.setItem(INVENTORY_KEY,JSON.stringify(inventory));renderInventory();updateInventoryStats()}catch(e){alert("Could not save inventory. Please check browser storage settings.")}}
+function normBook(s){return String(s||"").trim().toLowerCase().replace(/\s+/g," ")}
+function inventoryBorrowed(book){
+  return records.filter(r=>!r.returnedDate && (
+    r.inventoryId===book.id ||
+    (!r.inventoryId && ((book.code && normBook(r.bookCode)===normBook(book.code)) ||
+      (!r.bookCode && normBook(r.bookTitle)===normBook(book.title))))
+  )).length;
+}
+function inventoryAvailable(book){return Math.max(0,Number(book.totalCopies||0)-inventoryBorrowed(book))}
+function findInventoryForBorrow(title,code){
+  return inventory.find(b=>(code && normBook(b.code)===normBook(code)) || (!code && normBook(b.title)===normBook(title)) || (code && !b.code && normBook(b.title)===normBook(title)));
+}
+
+function refreshBorrowBookOptions(){
+  const list=document.getElementById("inventoryBookOptions");
+  if(list)list.innerHTML=inventory.map(b=>`<option value="${esc(b.title)}">${esc(b.code)} · ${inventoryAvailable(b)} available</option>`).join("");
+}
+document.getElementById("bookTitle").addEventListener("change",function(){
+  const b=inventory.find(x=>normBook(x.title)===normBook(this.value));
+  if(b){document.getElementById("bookCode").value=b.code;document.getElementById("bookAuthor").value=b.author||""}
+});
+
+function updateInventoryStats(){
+  const total=inventory.reduce((n,b)=>n+Number(b.totalCopies||0),0);
+  const borrowed=inventory.reduce((n,b)=>n+inventoryBorrowed(b),0);
+  document.getElementById("invTitles").textContent=inventory.length;
+  document.getElementById("invTotal").textContent=total;
+  document.getElementById("invAvailable").textContent=Math.max(0,total-borrowed);
+  document.getElementById("invBorrowed").textContent=borrowed;
+}
+function renderInventory(){
+  refreshBorrowBookOptions();
+  const q=(document.getElementById("inventorySearch")?.value||"").trim().toLowerCase();
+  const list=inventory.filter(b=>(b.title+" "+b.author+" "+b.code+" "+b.category).toLowerCase().includes(q));
+  const body=document.getElementById("inventoryTable");
+  if(!body)return;
+  body.innerHTML=list.length?list.map(b=>{
+    const borrowed=inventoryBorrowed(b),available=inventoryAvailable(b);
+    return `<tr><td><strong>${esc(b.title)}</strong><br><small>${esc(b.author||"Author not entered")}</small></td><td>${esc(b.code)}</td><td>${esc(b.category||"—")}</td><td>${b.totalCopies}</td><td>${borrowed}</td><td><span class="${available>0?'stock-good':'stock-low'}">${available}</span></td><td><div class="actions"><button class="btn secondary mini-btn" onclick="editInventory('${esc(b.id)}')">Edit</button><button class="btn red mini-btn" onclick="deleteInventory('${esc(b.id)}')">Delete</button></div></td></tr>`;
+  }).join(""):"<tr><td colspan='7' class='empty'>No books registered yet. Add the library's first book above.</td></tr>";
+  updateInventoryStats();
+}
+function editInventory(id){
+  const b=inventory.find(x=>x.id===id);if(!b)return;
+  const title=prompt("Book title:",b.title);if(title===null)return;
+  const code=prompt("Book code:",b.code);if(code===null)return;
+  const copies=prompt("Total copies owned:",String(b.totalCopies));if(copies===null)return;
+  const n=Number(copies);
+  if(!title.trim()||!code.trim()||!Number.isInteger(n)||n<1){alert("Enter a title, code and a whole number of copies (at least 1).");return}
+  if(inventory.some(x=>x.id!==id&&normBook(x.code)===normBook(code))){alert("That book code is already in use.");return}
+  const borrowed=inventoryBorrowed(b);if(n<borrowed){alert("Total copies cannot be less than the number currently borrowed ("+borrowed+").");return}
+  records.forEach(r=>{if(!r.inventoryId&&!r.returnedDate&&((b.code&&normBook(r.bookCode)===normBook(b.code))||(!r.bookCode&&normBook(r.bookTitle)===normBook(b.title))))r.inventoryId=b.id});
+  b.title=title.trim();b.code=code.trim();b.totalCopies=n;
+  const author=prompt("Author:",b.author||"");if(author!==null)b.author=author.trim();
+  const category=prompt("Category / subject:",b.category||"");if(category!==null)b.category=category.trim();
+  records.forEach(r=>{if(r.inventoryId===id){r.bookTitle=b.title;r.bookCode=b.code;r.bookAuthor=b.author}});
+  saveRecords();saveInventory();alert("Book details updated.");
+}
+function deleteInventory(id){
+  const b=inventory.find(x=>x.id===id);if(!b)return;
+  const borrowed=inventoryBorrowed(b);
+  if(borrowed){alert("This book cannot be deleted while "+borrowed+" copy/copies are still borrowed. Record the returns first.");return}
+  if(!confirm('Delete "'+b.title+'" from inventory? Old borrowing history will remain.'))return;
+  inventory=inventory.filter(x=>x.id!==id);saveInventory();
+}
+
+function loadRecords(){try{const d=JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");return Array.isArray(d)?d:[]}catch(e){return []}}
+function saveRecords(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(records));updateDashboard();renderRecords();renderReturns();renderHistory();updateAnalytics();if(typeof inventory!=="undefined"){renderInventory();updateInventoryStats()}}catch(e){alert("Could not save records in this browser. Please check browser storage settings.")}}
+function loadAuth(){try{return JSON.parse(localStorage.getItem(AUTH_KEY)||"null")}catch(e){return null}}
+function makeId(){return "AW-"+Date.now().toString(36).toUpperCase()+"-"+Math.random().toString(36).slice(2,5).toUpperCase()}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function today(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
+function statusOf(r){if(r.returnedDate)return "Returned";if(r.dueDate<today())return "Overdue";return "Borrowed"}
+function setupLogin(){const setup=!auth;document.getElementById("loginHeading").textContent=setup?"Create Librarian Account":"Librarian Login";document.getElementById("loginIntro").textContent=setup?"Set a username and password for this browser before using the library system.":"Sign in to manage the school library borrowing register.";document.getElementById("loginUsername").placeholder=setup?"Create username":"Username";document.getElementById("loginPassword").placeholder=setup?"Create password":"Enter password";document.getElementById("confirmField").classList.toggle("hidden",!setup);document.getElementById("loginSubmit").textContent=setup?"Create account":"Sign in";document.getElementById("loginNote").textContent="This is a basic local-device login. It is not secure online authentication. Keep your password private and back up the library records regularly."}
+document.getElementById("loginForm").addEventListener("submit",e=>{e.preventDefault();const u=document.getElementById("loginUsername").value.trim(),p=document.getElementById("loginPassword").value,c=document.getElementById("confirmPassword").value;if(!auth){if(u.length<3||p.length<6){alert("Use a username of at least 3 characters and a password of at least 6 characters.");return}if(p!==c){alert("The passwords do not match.");return}auth={username:u,password:p};localStorage.setItem(AUTH_KEY,JSON.stringify(auth));}else if(u!==auth.username||p!==auth.password){alert("Incorrect username or password.");return}sessionStorage.setItem("awasoLibraryLoggedIn","yes");document.getElementById("loginScreen").classList.add("hidden");document.getElementById("signedUser").textContent=auth.username;});
+function logout(){sessionStorage.removeItem("awasoLibraryLoggedIn");document.getElementById("loginPassword").value="";document.getElementById("loginScreen").classList.remove("hidden");setupLogin()}
+function showPage(page,button){document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));const target=document.getElementById(page+"Page");if(!target)return;target.classList.remove("hidden");document.querySelectorAll(".nav-btn").forEach(b=>b.classList.remove("active"));if(button&&button.classList.contains("nav-btn"))button.classList.add("active");else{const map={dashboard:0,borrow:1,records:2,returns:3,history:4,analytics:5,inventory:6};const nav=document.querySelectorAll(".sidebar .nav-btn");if(map[page]!==undefined)nav[map[page]].classList.add("active")}if(page==="borrow"&&!document.getElementById("borrowDate").value)document.getElementById("borrowDate").value=today();updateDashboard();if(page==="records")renderRecords();if(page==="returns")renderReturns();if(page==="history")renderHistory();if(page==="analytics")updateAnalytics();if(page==="inventory")renderInventory()}
+document.getElementById("borrowDate").value=today();
+document.getElementById("borrowForm").addEventListener("submit",function(e){e.preventDefault();const v=id=>document.getElementById(id).value.trim(),borrowDate=v("borrowDate"),dueDate=v("dueDate");if(dueDate<borrowDate){alert("The return date cannot be earlier than the borrowing date.");return}const chosenTitle=v("bookTitle"),chosenCode=v("bookCode"),book=findInventoryForBorrow(chosenTitle,chosenCode);if(!book){alert("This book is not registered in the inventory. Open Book Inventory and register it before recording a borrowing.");return}if(inventoryAvailable(book)<1){alert("No copies of this book are currently available.");return}const r={id:makeId(),studentName:v("studentName"),studentId:v("studentId"),studentClass:v("studentClass"),bookTitle:book.title,bookAuthor:book.author||v("bookAuthor"),bookCode:book.code,inventoryId:book.id,borrowDate,dueDate,notes:v("notes"),returnedDate:"",createdAt:new Date().toISOString()};if(!r.studentName||!r.studentId||!r.studentClass||!r.bookTitle){alert("Please complete all required fields.");return}records.unshift(r);saveRecords();this.reset();document.getElementById("borrowDate").value=today();showSlip(r.id)});
+function showSlip(id){const r=records.find(x=>x.id===id);if(!r)return;currentSlipId=id;document.getElementById("slipContent").innerHTML=`<div class="slip-header"><h2>AWASO STEM SHS</h2><h3 style="margin:5px">SCHOOL LIBRARY</h3><p>DIGITAL BOOK BORROWING SLIP</p></div><div class="slip-number">TRANSACTION NUMBER<br><span style="font-size:20px;color:#6045d8">${esc(r.id)}</span></div><h4>STUDENT INFORMATION</h4><div class="slip-row"><span>Student name</span><strong>${esc(r.studentName)}</strong></div><div class="slip-row"><span>Student ID</span><strong>${esc(r.studentId)}</strong></div><div class="slip-row"><span>Class</span><strong>${esc(r.studentClass)}</strong></div><h4>BOOK INFORMATION</h4><div class="slip-row"><span>Book title</span><strong>${esc(r.bookTitle)}</strong></div><div class="slip-row"><span>Author</span><strong>${esc(r.bookAuthor||"Not specified")}</strong></div><div class="slip-row"><span>Book code</span><strong>${esc(r.bookCode||"Not specified")}</strong></div><h4>BORROWING DETAILS</h4><div class="slip-row"><span>Date borrowed</span><strong>${esc(r.borrowDate)}</strong></div><div class="slip-row"><span>Expected return</span><strong>${esc(r.dueDate)}</strong></div><div class="slip-row"><span>Current status</span><strong>${statusOf(r)}</strong></div><div class="slip-row"><span>Return date</span><strong>${esc(r.returnedDate||"Not yet returned")}</strong></div>${r.notes?`<h4>ADDITIONAL NOTES</h4><p>${esc(r.notes)}</p>`:""}<div class="slip-note">This digital slip confirms that the above borrowing transaction has been recorded in the AWASO STEM SHS School Library register. Please return the book on or before the expected return date.<br><br>No physical signature or printing is required.</div>`;document.getElementById("slipModal").classList.remove("hidden")}
+function closeSlip(){document.getElementById("slipModal").classList.add("hidden")}
+function copySlip(){const r=records.find(x=>x.id===currentSlipId);if(!r)return;const t=`AWASO STEM SHS SCHOOL LIBRARY\nDIGITAL BOOK BORROWING SLIP\n\nTransaction: ${r.id}\nStudent: ${r.studentName}\nStudent ID: ${r.studentId}\nClass: ${r.studentClass}\nBook: ${r.bookTitle}\nAuthor: ${r.bookAuthor||"Not specified"}\nBook code: ${r.bookCode||"Not specified"}\nBorrowed: ${r.borrowDate}\nDue: ${r.dueDate}\nStatus: ${statusOf(r)}\nReturn date: ${r.returnedDate||"Not yet returned"}\n\nNo signature required.`;if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>alert("Borrowing slip copied successfully!")).catch(()=>fallbackCopy(t));else fallbackCopy(t)}
+function fallbackCopy(t){const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");alert("Borrowing slip copied.")}catch(e){alert("Copy is unavailable here. The slip remains visible on screen.")}ta.remove()}
+function renderRecords(){const search=(document.getElementById("recordSearch")?.value||"").toLowerCase(),filter=document.getElementById("recordFilter")?.value||"All",result=records.filter(r=>(r.id+" "+r.studentName+" "+r.studentId+" "+r.bookTitle+" "+r.studentClass).toLowerCase().includes(search)&&(filter==="All"||statusOf(r)===filter));document.getElementById("recordsTable").innerHTML=result.length?result.map(r=>{const s=statusOf(r),cls=s==="Returned"?"returned-status":s==="Overdue"?"overdue-status":"active-status";return `<tr><td><strong>${esc(r.id)}</strong></td><td>${esc(r.studentName)}<br><small>${esc(r.studentId)}</small></td><td>${esc(r.bookTitle)}</td><td>${esc(r.borrowDate)}</td><td>${esc(r.dueDate)}</td><td><span class="status ${cls}">${s}</span></td><td><button class="btn secondary" onclick="showSlip('${esc(r.id)}')">View slip</button></td></tr>`}).join(""):'<tr><td colspan="7" class="empty">No borrowing records found.</td></tr>'}
+function renderReturns(){const search=(document.getElementById("returnSearch")?.value||"").toLowerCase(),result=records.filter(r=>!r.returnedDate&&(r.studentName+" "+r.studentId+" "+r.bookTitle).toLowerCase().includes(search));document.getElementById("returnsTable").innerHTML=result.length?result.map(r=>{const s=statusOf(r),cls=s==="Overdue"?"overdue-status":"active-status";return `<tr><td>${esc(r.studentName)}<br><small>${esc(r.studentId)}</small></td><td>${esc(r.bookTitle)}</td><td>${esc(r.dueDate)}</td><td><span class="status ${cls}">${s}</span></td><td><button class="btn green" onclick="confirmReturn('${esc(r.id)}')">Mark returned</button></td></tr>`}).join(""):'<tr><td colspan="5" class="empty">No outstanding book returns.</td></tr>'}
+function confirmReturn(id){const r=records.find(x=>x.id===id);if(!r||r.returnedDate)return;if(!confirm(`Confirm that ${r.studentName} returned "${r.bookTitle}"?`))return;r.returnedDate=today();saveRecords();alert("Book return recorded successfully!")}
+function updateDashboard(){const active=records.filter(r=>!r.returnedDate),returned=records.filter(r=>!!r.returnedDate),overdue=active.filter(r=>r.dueDate<today());document.getElementById("totalCount").textContent=records.length;document.getElementById("activeCount").textContent=active.length;document.getElementById("returnedCount").textContent=returned.length;document.getElementById("overdueCount").textContent=overdue.length;const recent=records.slice(0,6);document.getElementById("recentTable").innerHTML=recent.length?recent.map(r=>{const s=statusOf(r),cls=s==="Returned"?"returned-status":s==="Overdue"?"overdue-status":"active-status";return `<tr><td>${esc(r.studentName)}</td><td>${esc(r.bookTitle)}</td><td><span class="status ${cls}">${s}</span></td></tr>`}).join(""):'<tr><td colspan="3" class="empty">No borrowing records yet.</td></tr>'}
+function renderHistory(){const q=(document.getElementById("historySearch")?.value||"").trim().toLowerCase(),body=document.getElementById("historyTable"),summary=document.getElementById("historySummary");if(!q){summary.textContent="Search for a student to view their borrowing history.";body.innerHTML='<tr><td colspan="6" class="empty">No student selected.</td></tr>';return}const matches=records.filter(r=>(r.studentName+" "+r.studentId).toLowerCase().includes(q));if(!matches.length){summary.textContent="No borrowing history found for that search.";body.innerHTML='<tr><td colspan="6" class="empty">No matching student records.</td></tr>';return}const key=matches[0].studentId,studentRecords=records.filter(r=>r.studentId.toLowerCase()===key.toLowerCase()),name=matches[0].studentName,active=studentRecords.filter(r=>!r.returnedDate).length,overdue=studentRecords.filter(r=>statusOf(r)==="Overdue").length;summary.innerHTML=`<strong>${esc(name)}</strong> · ID: ${esc(key)} · Class: ${esc(matches[0].studentClass)}<br>Total books borrowed: <strong>${studentRecords.length}</strong> · Currently out: <strong>${active}</strong> · Overdue: <strong>${overdue}</strong>`;body.innerHTML=studentRecords.map(r=>{const s=statusOf(r),cls=s==="Returned"?"returned-status":s==="Overdue"?"overdue-status":"active-status";return `<tr><td>${esc(r.bookTitle)}</td><td>${esc(r.borrowDate)}</td><td>${esc(r.dueDate)}</td><td>${esc(r.returnedDate||"—")}</td><td><span class="status ${cls}">${s}</span></td><td><button class="btn secondary" onclick="showSlip('${esc(r.id)}')">View</button></td></tr>`}).join("")}
+function updateAnalytics(){const active=records.filter(r=>!r.returnedDate),returned=records.filter(r=>r.returnedDate),overdue=active.filter(r=>r.dueDate<today()),students=new Set(records.map(r=>r.studentId.toLowerCase()));document.getElementById("studentCount").textContent=students.size;document.getElementById("outCount").textContent=active.length;document.getElementById("lateCount").textContent=overdue.length;document.getElementById("analyticsReturned").textContent=returned.length;document.getElementById("sumTotal").textContent=records.length;document.getElementById("sumActive").textContent=active.length;document.getElementById("sumReturned").textContent=returned.length;document.getElementById("sumOverdue").textContent=overdue.length;const books={},people={};records.forEach(r=>{books[r.bookTitle]=(books[r.bookTitle]||0)+1;const k=r.studentId.toLowerCase();if(!people[k])people[k]={name:r.studentName,id:r.studentId,count:0};people[k].count++});const topBooks=Object.entries(books).sort((a,b)=>b[1]-a[1]).slice(0,6),topPeople=Object.values(people).sort((a,b)=>b.count-a.count).slice(0,6);document.getElementById("popularBooks").innerHTML=topBooks.length?topBooks.map(([n,c])=>`<div class="metric-line"><span>${esc(n)}</span><strong>${c} borrow(s)</strong></div>`).join(""):'<div class="empty">No borrowing data yet.</div>';document.getElementById("activeStudents").innerHTML=topPeople.length?topPeople.map(p=>`<div class="metric-line"><span>${esc(p.name)} <small>(${esc(p.id)})</small></span><strong>${p.count} book(s)</strong></div>`).join(""):'<div class="empty">No borrowing data yet.</div>'}
+
+document.getElementById("inventoryForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  const val=id=>document.getElementById(id).value.trim();
+  const title=val("invTitle"),author=val("invAuthor"),code=val("invCode"),category=val("invCategory"),copies=Number(val("invCopies"));
+  if(!title||!code||!Number.isInteger(copies)||copies<1){alert("Enter the book title, a unique code and a valid number of copies.");return}
+  if(inventory.some(b=>normBook(b.code)===normBook(code))){alert("That book code is already registered. Use a different code or edit the existing book.");return}
+  inventory.unshift({id:"BK-"+Date.now().toString(36).toUpperCase(),title,author,code,category,totalCopies:copies,createdAt:new Date().toISOString()});
+  saveInventory();this.reset();document.getElementById("invCopies").value=1;alert("Book added to inventory successfully.");
+});
+
+function backupData(){const payload=JSON.stringify({app:"AWASO STEM SHS SCHOOL LIBRARY",version:5,exportedAt:new Date().toISOString(),records,inventory},null,2),blob=new Blob([payload],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="awaso-library-backup-"+today()+".json";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);alert("Backup download started. Keep the JSON file somewhere safe.")}
+function restoreData(){document.getElementById("restoreInput").click()}
+document.getElementById("restoreInput").addEventListener("change",function(){const file=this.files&&this.files[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const data=JSON.parse(reader.result),list=Array.isArray(data)?data:data.records;if(!Array.isArray(list))throw new Error("Invalid backup");if(!confirm("Restore this backup? It will replace the records and inventory currently saved in this browser."))return;records=list;inventory=Array.isArray(data.inventory)?data.inventory:inventory;saveRecords();saveInventory();showPage("dashboard");alert("Backup restored successfully.")}catch(e){alert("That file is not a valid AWASO library backup.")}finally{this.value=""}};reader.onerror=()=>{alert("Could not read that backup file.");this.value=""};reader.readAsText(file)});
+document.getElementById("slipModal").addEventListener("click",e=>{if(e.target.id==="slipModal")closeSlip()});
+setupLogin();if(sessionStorage.getItem("awasoLibraryLoggedIn")==="yes"&&auth){document.getElementById("loginScreen").classList.add("hidden");document.getElementById("signedUser").textContent=auth.username}updateDashboard();renderRecords();renderReturns();renderHistory();updateAnalytics();renderInventory();
+</script></body></html>
